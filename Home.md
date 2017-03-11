@@ -23,9 +23,12 @@ https://github.com/yakst/unofficialmysqlguide-ja/projects/1
 
 ###　翻訳、レビュープロセスについて
 
-
+本レポジトリのmasterブランチが公開資材です。
 
 2. 記事の翻訳を行う
+
+最新のmasterブランチから翻訳ページに対応する作業ブランチを作成し新規ポストを作成します。
+
 
 3. 翻訳後の記事をReview状態にする
 
