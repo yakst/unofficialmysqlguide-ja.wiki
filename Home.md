@@ -12,7 +12,8 @@ https://yakst.github.io/unofficialmysqlguide-ja/
 
 ### 参加方法
 
-1. 下記で担当がついていない記事を選んでInprogressにする
+「お約束」にご了承いただき、下記で担当がついていない記事を選んでInprogressにする
+
 https://github.com/yakst/unofficialmysqlguide-ja/projects/1
 
 お約束
