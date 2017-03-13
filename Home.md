@@ -25,7 +25,7 @@ https://github.com/yakst/unofficialmysqlguide-ja/projects/1
 
 本レポジトリのmasterブランチが公開資材です。
 
-- 記事の翻訳を行う
+#### 記事の翻訳を行う
 
 最新のmasterブランチから翻訳ページに対応する作業ブランチを作成し新規ポストを作成します。
 _postsディレクトリ下にファイルを追加してマークダウン形式で記載します。
