@@ -38,7 +38,10 @@ _postsディレクトリ下にファイルを追加してマークダウン形�
 * original_url: 原文のURL
 * translator: twitterアカウントなどを適宜ご記載ください
 
-- ローカルでの動作確認
+マークダウンの動作確認には下記サイトなども有用です。
+https://app.classeur.io/
+
+#### ローカルでの動作確認
 
 ```
 bundle exec jekyll serve
