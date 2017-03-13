@@ -30,6 +30,14 @@ https://github.com/yakst/unofficialmysqlguide-ja/projects/1
 最新のmasterブランチから翻訳ページに対応する作業ブランチを作成し新規ポストを作成します。
 _postsディレクトリ下にファイルを追加してマークダウン形式で記載します。
 
+ファイルの一番上には他のファイルに倣って規定の項目を記入お願いします
+
+* title: ページタイトル
+* date: 翻訳日付
+* article_index: Issueの番号を記入お願いします。記事の左メニューのソートキーに利用しています
+* original_url: 原文のURL
+* translator: twitterアカウントなどを適宜ご記載ください
+
 - ローカルでの動作確認
 
 ```
