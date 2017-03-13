@@ -51,4 +51,4 @@ bundle exec jekyll serve
 
 #### Review
 
-Pull RequestのReviewerを設定お願いします。
+branchをpushいただきmasterブランチに対するPull Requestを作成、Reviewerを設定お願いします。
