@@ -49,6 +49,6 @@ bundle exec jekyll serve
 
 上記コマンドでローカルでサーバーが起動するので動作確認ができます
 
-- 翻訳後の記事をReview状態にする
+#### Review
 
-## その他
+Pull RequestのReviewerを設定お願いします。
