@@ -44,7 +44,7 @@ https://app.classeur.io/
 #### ローカルでの動作確認
 
 ```
-bundle exec jekyll serve
+bundle exec jekyll serve --baseurl ''
 ```
 
 上記コマンドでローカルでサーバーが起動するので動作確認ができます
